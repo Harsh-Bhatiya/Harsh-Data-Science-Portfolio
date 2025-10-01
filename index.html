@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsh Bhatiya | Data Scientist Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* Dark background */
+            color: #c9d1d9; /* Light text */
+            scroll-behavior: smooth;
+        }
+    </style>
+    <!-- Configuration for Tailwind colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#4a90e2', /* A professional blue */
+                        'secondary': '#161b22', /* Slightly lighter dark background */
+                        'accent': '#a8e6cf', /* Light accent color */
+                    }
+                }
+            }
+        }; <!-- FIX: Added missing closing brace and semicolon for the JS object -->
+    </script>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-secondary shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-extrabold text-primary tracking-wider">Harsh Bhatiya </a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="text-lg hover:text-primary transition duration-300">About</a>
+                <a href="#projects" class="text-lg hover:text-primary transition duration-300">Projects</a>
+                <a href="#contact" class="text-lg hover:text-primary transition duration-300">Contact</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg hover:bg-gray-700 transition duration-300">
+                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-secondary border-t border-gray-700">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700">About</a>
+                <a href="#projects" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700">Projects</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-24 pb-32 px-4 sm:px-6 lg:px-8 bg-secondary">
+        <div class="max-w-7xl mx-auto text-center">
+            <img class="w-32 h-32 mx-auto rounded-full object-cover mb-6 border-4 border-primary shadow-2xl"
+                 src="https://placehold.co/128x128/4a90e2/ffffff?text=HB"
+                 alt="Professional Headshot of Harsh Bhatiya"
+                 onerror="this.onerror=null; this.src='https://placehold.co/128x128/4a90e2/ffffff?text=HB';">
+
+            <h1 class="text-5xl sm:text-6xl font-extrabold mb-4 leading-tight text-white">
+                Hello, I'm <span class="text-primary">Harsh Bhatiya</span>
+            </h1>
+            <p class="text-xl sm:text-2xl mb-8 font-light text-gray-400">
+                Data Scientist | Transforming Data into Actionable Insights
+            </p>
+            <p class="text-lg mb-10 p-3 bg-green-900/30 border border-green-700 rounded-lg inline-block text-green-300 font-semibold">
+                Actively seeking new opportunities in Data Science. Let's connect!
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#projects" class="px-8 py-3 bg-primary text-white font-semibold rounded-full hover:bg-blue-600 transition duration-300 transform hover:scale-105 shadow-xl">
+                    View My Projects
+                </a>
+                <a href="mailto:bhatiyaharsh41@gmail.com" class="px-8 py-3 border border-primary text-primary font-semibold rounded-full hover:bg-primary hover:text-white transition duration-300 transform hover:scale-105">
+                    Email Me
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12 border-b-2 border-primary pb-2 inline-block mx-auto text-white">About Me</h2>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-lg mb-6 leading-relaxed text-gray-300">
+                        As a fully proficient and job-ready Data Scientist, I possess comprehensive expertise in building robust predictive models and extracting meaningful patterns from complex datasets. My dedication is to applying statistical rigor and advanced machine learning techniques to solve real-world business challenges, driving impact in data-driven environments.
+                    </p>
+                    <p class="text-lg leading-relaxed text-gray-300">
+                        I'm currently seeking a Data Scientist role as the next crucial step to apply my comprehensive skills in a professional environment, and further accelerate my growth and expertise.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4 text-primary">Key Skills & Tools</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="skill-badge">Python (Pandas, NumPy)</span>
+                        <span class="skill-badge">Machine Learning (Scikit-learn)</span>
+                        <span class="skill-badge">Deep Learning (TensorFlow,)</span>
+                        <span class="skill-badge">SQL & Advance Exel For Database Management</span>
+                        <span class="skill-badge">Data Visualization (Matplotlib, PowerBI)</span>
+                        <span class="skill-badge">Cloud Platforms (AWS/GCP/Azure)</span>
+                        <span class="skill-badge">Big Data (Spark)</span>
+                        <span class="skill-badge">A/B Testing & Statistics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 px-4 sm:px-6 lg:px-8 bg-secondary">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 border-b-2 border-primary pb-2 inline-block mx-auto text-white">Featured Projects</h2>
+
+            <div class="grid md:grid-cols-3 gap-10">
+
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <h3 class="text-2xl font-semibold mb-3 text-primary">Customer Churn Prediction</h3>
+                    <p class="text-gray-400 mb-4">
+                        Developed a high-accuracy classification model using **Gradient Boosting** to predict customer attrition. Achieved 92% AUC on validation data and identified key features driving churn.
+                    </p>
+                    <p class="text-sm font-medium text-accent mb-4">Tools: Python, Scikit-learn, Optuna, Streamlit</p>
+                    <a href="https://github.com/Harsh-Bhatiya" target="_blank" class="project-link">
+                        View Code & Live Demo &rarr;
+                    </a>
+                </div>
+
+                <!-- Project 2 - Sales Forecasting -->
+                <div class="project-card">
+                    <h3 class="text-2xl font-semibold mb-3 text-primary">Sales Forecasting and Demand Planning</h3>
+                    <p class="text-gray-400 mb-4">
+                        Developed a robust time series model using **ARIMA/Prophet** to predict quarterly sales with high accuracy. The forecasts drove optimized inventory management, reducing waste by 15%.
+                    </p>
+                    <p class="text-sm font-medium text-accent mb-4">Tools: Python,Excel, Time Series Models, Pandas, SQL, PowerBI</p>
+                    <a href="https://github.com/Harsh-Bhatiya" target="_blank" class="project-link">
+                        View Technical Write-up &rarr;
+                    </a>
+                </div>
+
+                <!-- Project 3 - Dead Stock Analysis (UPDATED) -->
+                <div class="project-card">
+                    <h3 class="text-2xl font-semibold mb-3 text-primary">Dead Stock Optimization and Inventory Analysis</h3>
+                    <p class="text-gray-400 mb-4">
+                        Developed a **classification model** to identify products at high risk of becoming dead stock, utilizing sales velocity, seasonality, and lead time data. The project resulted in a **significant reduction in holding costs** (e.g., 20%).
+                    </p>
+                    <p class="text-sm font-medium text-accent mb-4">Tools: Python, Classification Models, Pandas, SQL, Visualization (Tableau/PowerBI)</p>
+                    <a href="https://github.com/Harsh-Bhatiya" target="_blank" class="project-link">
+                        View Analysis Report &rarr;
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6 text-white">Let's Build Something Great Together</h2>
+            <p class="text-xl text-gray-400 mb-12">
+                I'm currently open to new data science roles where I can contribute my skills. Feel free to reach out!
+            </p>
+                <p class="text-xl text-gray-400 mb-12">
+                  Phone - +918440921109 
+                  </br>
+                  Gmail - bhatiyaharsh41@gmail.com
+              </p>
+
+            <div class="flex justify-center space-x-6">
+                <a href="mailto:bhatiyaharsh41@gmail.com" class="contact-icon-link">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm0 2v1.5l8 5.18 8-5.18V6H4zm0 12h16V9.5l-8 5.18-8-5.18V18z"></path></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/harsh-bhatiya-36685b23a/" target="_blank" class="contact-icon-link">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.636c0-3.37-4-3.565-4 0v5.636h-3v-11h3v1.765c1.395-2.534 5-2.35 5 2.306v6.929z"></path></svg>
+                </a>
+                <a href="https://github.com/Harsh-Bhatiya" target="_blank" class="contact-icon-link">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 0C5.372 0 0 5.372 0 12c0 5.303 3.438 9.8 8.207 11.387.6.111.82-.26.82-.577 0-.285-.011-1.04-.016-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.25 3.633 17.222 3.269 16.732c-.56-.384-1.353-.357-1.353-.357-.993.07-.075.69.074.87.974.673 1.48 1.547 1.48 1.547.868 1.488 2.274 1.058 2.822.808.087-.627.34-1.058.625-1.305-2.164-.24-4.437-1.082-4.437-4.81 0-1.06.377-1.928 1.002-2.605-.101-.243-.435-1.23.096-2.569 0 0 .817-.26 2.673 1.002.775-.215 1.59-.323 2.405-.327.815.004 1.63.112 2.405.327 1.856-1.262 2.673-1.002 2.673-1.002.53 1.339.197 2.326.096 2.569.625.677 1.002 1.545 1.002 2.605 0 3.738-2.276 4.568-4.444 4.803.357.307.68.917.68 1.848 0 1.332-.012 2.405-.012 2.736 0 .318.219.693.829.576C20.565 21.8 24 17.307 24 12c0-6.628-5.372-12-12-12z"></path></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary py-8 mt-12 border-t border-gray-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-500 text-sm">
+            <p>&copy; 2025 Harsh Bhatiya. Built with Tailwind CSS.</p>
+        </div>
+    </footer>
+
+    <!-- CSS Styling for Reusable Components -->
+    <style>
+        .skill-badge {
+            @apply px-4 py-2 bg-gray-800 text-accent rounded-full text-sm font-medium transition duration-300 hover:bg-primary/20 cursor-default;
+        }
+        .project-card {
+            @apply bg-secondary p-6 rounded-xl shadow-2xl border border-gray-700 hover:border-primary transition duration-300 transform hover:scale-[1.02];
+        }
+        .project-link {
+            @apply inline-block mt-4 text-primary font-semibold hover:text-blue-400 transition duration-300;
+        }
+        .contact-icon-link {
+            @apply text-gray-400 hover:text-primary transition duration-300 transform hover:scale-110;
+        }
+    </style>
+
+    <!-- JavaScript for Mobile Menu Functionality -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const button = document.getElementById('mobile-menu-button');
+            const menu = document.getElementById('mobile-menu');
+
+            button.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+
+            // Close menu when a link is clicked
+            menu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
